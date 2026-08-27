@@ -1,0 +1,5 @@
+{
+    "name": "Cloud Script",
+    "image": "mcr.microsoft.com/devcontainers/python:3.12",
+    "postStartCommand": "bash start.sh"
+}
